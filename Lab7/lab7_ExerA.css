@@ -1,0 +1,126 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Left side navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 170px;
+  height: 100%;
+  background-color: #406041;
+  padding-top: 20px;
+}
+
+.sidenav a {
+  display: block;
+  color: #ffffff;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.sidenav a:hover {
+  background-color: #406041;
+}
+
+/* Offset main content so that the fixed sidebar does not overlap it */
+.main-content {
+  margin-left: 170px;
+  padding: 20px;
+}
+/* Banner */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  padding: 12px 24px;
+  background-color: rgba(0, 0, 0, 0.5);
+  margin: 0;
+}
+
+/* Automatic slideshow */
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Progress bar */
+.progress-container {
+  background: #e0e0e0;
+  height: 26px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background: #5d865e;
+  height: 100%;
+  width: 0%;
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+  line-height: 26px;
+  transition: width 0.3s ease;
+}
+
+.status-msg {
+  color: #c62828;
+  font-weight: bold;
+  min-height: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+/* FAQ buttons */
+.collapsible {
+  width: 100%;
+  text-align: left;
+  background-color: #e8f5e9;
+  border: 1px solid #c8e6c9;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.collapsible:hover {
+  background-color: #c8e6c9;
+}
+
+.content {
+  display: none;
+  padding: 10px 14px;
+  background: #f1f1f1;
+  border: 1px solid #dddddd;
+  border-top: none;
+}

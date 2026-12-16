@@ -1,0 +1,162 @@
+/* 1. Theme Variables and Bootstrap Overrides */
+:root {
+  --brand-purple: #5B21B6;
+  --brand-dark: #1E1638;
+  --brand-accent: #FBBF24;
+
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-color: #1F2937;
+  --bs-body-font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* 2. Base Typography and Paragraph Spacing */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  color: var(--bs-body-color);
+  font-family: var(--bs-body-font-family);
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Poppins', sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* 3. Navigation Bar and Active Link Styling */
+.navbar {
+  background-color: var(--brand-purple);
+}
+
+.navbar-brand {
+  font-size: 1.35rem;
+}
+
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  padding-bottom: 0.3rem;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom-color: var(--brand-accent);
+}
+
+.btn-cart {
+  background-color: var(--brand-accent);
+  color: #111827;
+  border: none;
+}
+
+.btn-cart:hover {
+  background-color: #f59e0b;
+  color: #111827;
+}
+
+/* 4. Hero Header Section */
+.hero-header {
+  background-image: linear-gradient(135deg, #2E1065 0%, #5B21B6 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-art-box {
+  background-color: rgba(17, 12, 36, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* 5. Branded Buttons and Section Dividers */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: #111827;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #f59e0b;
+  border-color: #f59e0b;
+  color: #111827;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--brand-purple);
+  --bs-btn-border-color: var(--brand-purple);
+  --bs-btn-hover-bg: #4c1d95;
+  --bs-btn-hover-border-color: #4c1d95;
+}
+
+.section-title {
+  color: var(--brand-dark);
+}
+
+.title-underline {
+  width: 68px;
+  height: 4px;
+  background-color: var(--brand-accent);
+  border-radius: 2px;
+}
+
+/* 6. Product Cards and Card Cover Gradients */
+.product-card {
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(30, 22, 56, 0.12);
+}
+
+.product-img {
+  height: 165px;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-img-1 {
+  background-image: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
+}
+
+.product-img-2 {
+  background-image: linear-gradient(135deg, #F59E0B 0%, #9333EA 100%);
+}
+
+.product-img-3 {
+  background-image: linear-gradient(135deg, #93C5FD 0%, #1E1B4B 100%);
+}
+
+.price-tag {
+  color: var(--brand-purple);
+  font-size: 1.05rem;
+}
+
+/* 7. Modal and Footer Styling */
+.modal-header-purple {
+  background-color: var(--brand-purple);
+}
+
+.site-footer {
+  background-color: var(--brand-dark);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--brand-accent);
+  text-decoration: underline;
+}
